@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.3.0"
+  version: "2.4.0"
 
 package:
   name: mcp-types
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mcp-types/mcp_types-${{ version }}.tar.gz
-  sha256: d1e46549edb35ee19a94940fcee6d1addd7e589ab7ea92dda83f5d84781fc362
+  sha256: e4894e2cdea74d676929e7a79d18f48651d4d550be9ef2a4f56287493f8aad53
 
 build:
   number: 0
