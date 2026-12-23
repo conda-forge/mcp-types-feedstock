@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.4.0"
+  version: "2.4.1"
 
 package:
   name: mcp-types
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mcp-types/mcp_types-${{ version }}.tar.gz
-  sha256: e4894e2cdea74d676929e7a79d18f48651d4d550be9ef2a4f56287493f8aad53
+  sha256: 330e190ecf6bf41386cf101fd275545f68479887c2c44d622658d749b367295a
 
 build:
   number: 0
@@ -24,9 +24,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - pydantic >=2.12.0
     - typing_extensions >=4.13.0
-
 tests:
   - python:
       imports:
